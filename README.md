@@ -1,10 +1,5 @@
 # ✊ Rock, Paper, Scissors
 
-Play Rock, Paper, Scissors against the computer, built with Python and [Streamlit](https://streamlit.io).
-
-🔗 **Live app:** `https://rock-paper-scissors.streamlit.app` *(replace with your real URL after deploying)*
-💻 **Source:** `https://github.com/<your-username>/rock-paper-scissors`
-
 ## How the game works
 
 You pick Rock, Paper or Scissors. The computer picks one at random. Both choices are shown and the winner is announced.
