@@ -17,7 +17,7 @@ You can play as many rounds as you like. A live scoreboard tracks rounds, your w
 ## Run it locally
 
 ```bash
-git clone https://github.com/<your-username>/rock-paper-scissors.git
+git clone <url>
 cd rock-paper-scissors
 pip install -r requirements.txt
 streamlit run app.py
@@ -53,7 +53,7 @@ git init
 git add .
 git commit -m "Add Rock, Paper, Scissors Streamlit app"
 git branch -M main
-git remote add origin https://github.com/<your-username>/rock-paper-scissors.git
+git remote add origin <url>
 git push -u origin main
 ```
 
